@@ -3,8 +3,13 @@ SAW wrapper for Haply Inverse3 haptic devices. This repository provides a core c
 * Example application with Qt based GUI
 * ROS node (also with Qt based GUI)
 
+# License
+
+You may use the SAW-authored contents of this repository under either the
+[MIT License](LICENSE) or the [CISST Software License Agreement](LICENSE-CISST),
+at your option. In source headers, `LicenseRef-CISST` refers to `LICENSE-CISST`.
+
 # Links
- * License: http://github.com/jhu-cisst/cisst/blob/master/license.txt
  * JHU-LCSR software: http://jhu-lcsr.github.io/software/
 
 # Dependencies

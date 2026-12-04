@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT OR LicenseRef-CISST
+
 """Run the Haply console with the Newton patient cart."""
 
 from pathlib import Path
